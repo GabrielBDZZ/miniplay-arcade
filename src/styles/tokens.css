@@ -1,49 +1,68 @@
 /* ============================================
    MiniPlay Arcade — Design Tokens
+   Inspired by Supabase dark aesthetic
    ============================================ */
 
 :root {
-  /* ---- Colors ---- */
-  --color-bg-primary: #0a0a0f;
-  --color-bg-secondary: #14141f;
-  --color-bg-card: #1a1a2e;
-  --color-bg-card-hover: #22223a;
-  --color-bg-overlay: rgba(10, 10, 15, 0.85);
+  /* ---- Backgrounds ---- */
+  --color-bg-primary: #121212;
+  --color-bg-alt: #0F0F0F;
+  --color-bg-secondary: #171717;
+  --color-bg-card: #1F1F1F;
+  --color-bg-card-hover: #262626;
+  --color-bg-surface: #212121;
+  --color-bg-surface-deep: #292929;
+  --color-bg-control: #242424;
+  --color-bg-overlay: rgba(0, 0, 0, 0.65);
+  --color-bg-selection: #313131;
 
-  --color-primary: #7c3aed;
-  --color-primary-light: #a78bfa;
-  --color-primary-dark: #5b21b6;
+  /* ---- Brand Green (the hero) ---- */
+  --color-brand: #3ECF8E;
+  --color-brand-accent: #34B27B;
+  --color-brand-glow: rgba(62, 207, 142, 0.08);
+  --color-brand-border: rgba(62, 207, 142, 0.25);
+  --color-brand-dim: #003D26;
 
-  --color-secondary: #06b6d4;
-  --color-secondary-light: #67e8f9;
+  /* ---- Semantic aliases ---- */
+  --color-primary: var(--color-brand);
+  --color-primary-light: #84DEB5;
+  --color-primary-dark: var(--color-brand-accent);
 
-  --color-accent: #f59e0b;
-  --color-accent-light: #fbbf24;
+  --color-secondary: #6B6EFA;
+  --color-secondary-light: #9B9DFC;
 
-  --color-success: #10b981;
-  --color-error: #ef4444;
-  --color-warning: #f59e0b;
+  --color-accent: #F59E0B;
+  --color-accent-light: #FBBF24;
 
-  --color-text: #f1f5f9;
-  --color-text-muted: #94a3b8;
-  --color-text-dim: #64748b;
+  --color-success: #3ECF8E;
+  --color-error: #E54D2E;
+  --color-warning: #DB7F00;
 
-  --color-border: #2a2a3e;
-  --color-border-hover: #3a3a5e;
+  /* ---- Text / Foreground ---- */
+  --color-text: #FAFAFA;
+  --color-text-secondary: #B4B4B4;
+  --color-text-muted: #898989;
+  --color-text-dim: #4D4D4D;
+
+  /* ---- Borders ---- */
+  --color-border: #2E2E2E;
+  --color-border-muted: #242424;
+  --color-border-hover: #363636;
+  --color-border-strong: #454545;
 
   /* ---- Typography ---- */
-  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-ui: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Source Code Pro', Menlo, monospace;
 
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: 1.875rem;
-  --text-4xl: 2.25rem;
-  --text-5xl: 3rem;
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 2rem;       /* 32px */
+  --text-4xl: 2.5rem;     /* 40px */
+  --text-5xl: 3.25rem;    /* 52px */
 
   --font-normal: 400;
   --font-medium: 500;
@@ -51,9 +70,11 @@
   --font-bold: 700;
   --font-extrabold: 800;
 
-  --leading-tight: 1.25;
+  --leading-tight: 1.2;
   --leading-normal: 1.5;
   --leading-relaxed: 1.75;
+  --tracking-tight: -0.025em;
+  --tracking-wide: 0.08em;
 
   /* ---- Spacing ---- */
   --space-1: 0.25rem;
@@ -67,8 +88,10 @@
   --space-12: 3rem;
   --space-16: 4rem;
   --space-20: 5rem;
+  --space-24: 6rem;
 
   /* ---- Border Radius ---- */
+  --radius-xs: 2px;
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 12px;
@@ -76,12 +99,13 @@
   --radius-full: 9999px;
 
   /* ---- Shadows ---- */
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.5);
-  --shadow-glow-primary: 0 0 20px rgba(124, 58, 237, 0.3);
-  --shadow-glow-secondary: 0 0 20px rgba(6, 182, 212, 0.3);
-  --shadow-glow-accent: 0 0 20px rgba(245, 158, 11, 0.3);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --shadow-glow-brand: 0 0 20px rgba(62, 207, 142, 0.2);
+  --shadow-glow-primary: 0 0 20px rgba(62, 207, 142, 0.2);
+  --shadow-glow-secondary: 0 0 20px rgba(107, 110, 250, 0.2);
+  --shadow-glow-accent: 0 0 20px rgba(245, 158, 11, 0.2);
 
   /* ---- Transitions ---- */
   --transition-fast: 150ms ease;
@@ -97,7 +121,7 @@
   --z-toast: 400;
 
   /* ---- Layout ---- */
-  --navbar-height: 64px;
-  --content-max-width: 1200px;
+  --navbar-height: 56px;
+  --content-max-width: 1128px;
   --game-max-width: 800px;
 }

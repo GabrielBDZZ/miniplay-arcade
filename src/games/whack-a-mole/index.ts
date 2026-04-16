@@ -102,9 +102,10 @@ const STYLES = `
   }
   .wam-hud-label {
     font-size: var(--text-xs);
+    font-family: var(--font-mono);
     color: var(--color-text-muted);
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: var(--tracking-wide);
   }
   .wam-hud-value {
     font-size: var(--text-2xl);
@@ -202,12 +203,12 @@ const STYLES = `
   .wam-bonk {
     position: absolute;
     z-index: 10;
-    font-weight: var(--font-extrabold);
+    font-weight: var(--font-semibold);
     font-size: var(--text-lg);
-    color: var(--color-accent);
+    color: var(--color-brand);
     pointer-events: none;
     animation: wam-bonk-rise 0.6s ease-out forwards;
-    text-shadow: 0 0 8px rgba(245, 158, 11, 0.6);
+    text-shadow: 0 0 8px rgba(62, 207, 142, 0.6);
     font-family: var(--font-ui);
   }
 
@@ -231,9 +232,9 @@ const STYLES = `
   }
   .wam-title {
     font-size: var(--text-4xl);
-    font-weight: var(--font-extrabold);
+    font-weight: var(--font-semibold);
     margin-bottom: var(--space-2);
-    background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+    background: linear-gradient(135deg, var(--color-brand), var(--color-primary-light));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -258,14 +259,14 @@ const STYLES = `
     font-weight: var(--font-semibold);
     font-family: var(--font-ui);
     cursor: pointer;
-    color: #fff;
-    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    color: #111;
+    background: linear-gradient(135deg, var(--color-brand), var(--color-brand-accent));
     box-shadow: var(--shadow-glow-primary);
     transition: transform var(--transition-fast), box-shadow var(--transition-fast);
   }
   .wam-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 0 30px rgba(124, 58, 237, 0.5);
+    box-shadow: 0 0 30px rgba(62, 207, 142, 0.4);
   }
   .wam-btn:active {
     transform: translateY(0) scale(0.97);
@@ -274,11 +275,11 @@ const STYLES = `
   /* Game over specifics */
   .wam-final-score {
     font-size: var(--text-5xl);
-    font-weight: var(--font-extrabold);
-    color: var(--color-success);
+    font-weight: var(--font-semibold);
+    color: var(--color-brand);
     font-family: var(--font-mono);
     margin: var(--space-4) 0;
-    text-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+    text-shadow: 0 0 20px rgba(62, 207, 142, 0.4);
   }
   .wam-stats-row {
     display: flex;
@@ -298,17 +299,19 @@ const STYLES = `
   }
   .wam-stat-label {
     font-size: var(--text-xs);
+    font-family: var(--font-mono);
     color: var(--color-text-muted);
     text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
     margin-top: var(--space-1);
   }
   .wam-new-record {
     display: inline-block;
     padding: var(--space-1) var(--space-3);
-    background: rgba(245, 158, 11, 0.15);
-    border: 1px solid var(--color-accent);
+    background: rgba(62, 207, 142, 0.15);
+    border: 1px solid var(--color-brand);
     border-radius: var(--radius-full);
-    color: var(--color-accent);
+    color: var(--color-brand);
     font-size: var(--text-sm);
     font-weight: var(--font-semibold);
     margin-bottom: var(--space-4);
@@ -316,7 +319,7 @@ const STYLES = `
   }
   .wam-highscore-line {
     font-size: var(--text-sm);
-    color: var(--color-text-dim);
+    color: var(--color-text-muted);
     margin-bottom: var(--space-6);
   }
 

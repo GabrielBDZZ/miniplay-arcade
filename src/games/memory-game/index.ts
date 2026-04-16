@@ -258,7 +258,7 @@ const STYLES = `
   gap: var(--space-6, 1.5rem);
   padding: var(--space-4, 1rem);
   font-family: var(--font-ui, sans-serif);
-  color: var(--color-text, #e2e8f0);
+  color: var(--color-text, #FAFAFA);
   width: 100%;
   max-width: 520px;
   margin: 0 auto;
@@ -277,7 +277,7 @@ const STYLES = `
 
 .mg-title {
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.02em;
 }
 
@@ -292,10 +292,10 @@ const STYLES = `
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: var(--color-bg-secondary, #1e293b);
+  background: var(--color-bg-secondary, #171717);
   padding: var(--space-2, 0.5rem) var(--space-3, 0.75rem);
   border-radius: var(--radius-md, 8px);
-  border: 1px solid var(--color-border, #334155);
+  border: 1px solid var(--color-border, #2E2E2E);
   min-width: 72px;
 }
 
@@ -303,20 +303,20 @@ const STYLES = `
   font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-text-muted, #94a3b8);
+  color: var(--color-text-muted, #898989);
   margin-bottom: 2px;
 }
 
 .mg-stat-value {
   font-size: 1.1rem;
   font-weight: 600;
-  color: var(--color-primary-light, #7dd3fc);
+  color: var(--color-brand, #3ECF8E);
 }
 
 /* ---- New game button ---- */
 .mg-btn {
-  background: var(--color-primary, #0ea5e9);
-  color: #fff;
+  background: var(--color-brand, #3ECF8E);
+  color: #111;
   border: none;
   padding: var(--space-2, 0.5rem) var(--space-4, 1rem);
   border-radius: var(--radius-md, 8px);
@@ -328,8 +328,8 @@ const STYLES = `
   letter-spacing: 0.02em;
 }
 .mg-btn:hover {
-  background: var(--color-primary-light, #38bdf8);
-  box-shadow: var(--shadow-glow-primary, 0 0 12px rgba(14,165,233,0.4));
+  background: var(--color-brand-accent, #34B27B);
+  box-shadow: 0 0 12px rgba(62, 207, 142, 0.4);
   transform: translateY(-1px);
 }
 .mg-btn:active {
@@ -373,14 +373,14 @@ const STYLES = `
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 2px solid var(--color-border, #334155);
+  border: 2px solid var(--color-border, #2E2E2E);
   transition: border-color 0.3s, box-shadow 0.3s;
 }
 
 /* Front = emoji side (initially hidden, shown when flipped) */
 .mg-card-front {
   transform: rotateY(180deg);
-  background: var(--color-bg-card, #1e293b);
+  background: var(--color-bg-card, #1F1F1F);
 }
 
 .mg-card-emoji {
@@ -391,7 +391,7 @@ const STYLES = `
 
 /* Back = hidden side (shown initially) */
 .mg-card-back {
-  background: linear-gradient(135deg, var(--color-primary, #0ea5e9) 0%, var(--color-secondary, #8b5cf6) 100%);
+  background: linear-gradient(135deg, var(--color-brand, #3ECF8E) 0%, var(--color-secondary, #6B6EFA) 100%);
   box-shadow: inset 0 0 20px rgba(0,0,0,0.15);
 }
 
@@ -404,14 +404,14 @@ const STYLES = `
 
 /* Hover on un-flipped cards */
 .mg-card-wrapper:not(.mg-flipped):not(.mg-matched):hover .mg-card-back {
-  border-color: var(--color-primary-light, #38bdf8);
-  box-shadow: var(--shadow-glow-primary, 0 0 12px rgba(14,165,233,0.4));
+  border-color: var(--color-brand, #3ECF8E);
+  box-shadow: 0 0 12px rgba(62, 207, 142, 0.4);
 }
 
 /* Matched glow */
 .mg-card-wrapper.mg-matched .mg-card-front {
-  border-color: var(--color-success, #22c55e);
-  box-shadow: 0 0 14px rgba(34,197,94,0.45);
+  border-color: var(--color-success, #3ECF8E);
+  box-shadow: 0 0 14px rgba(62,207,142,0.45);
 }
 
 .mg-card-wrapper.mg-matched {
@@ -426,7 +426,7 @@ const STYLES = `
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background: rgba(15, 23, 42, 0.92);
+  background: rgba(18, 18, 18, 0.92);
   backdrop-filter: blur(6px);
   border-radius: var(--radius-lg, 12px);
   opacity: 0;
@@ -452,7 +452,7 @@ const STYLES = `
   font-size: 1.6rem;
   font-weight: 700;
   margin-bottom: var(--space-4, 1rem);
-  background: linear-gradient(90deg, var(--color-primary, #0ea5e9), var(--color-accent, #f59e0b));
+  background: linear-gradient(90deg, var(--color-brand, #3ECF8E), var(--color-brand-accent, #34B27B));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -463,12 +463,12 @@ const STYLES = `
   flex-direction: column;
   gap: var(--space-2, 0.5rem);
   font-size: 1rem;
-  color: var(--color-text-muted, #94a3b8);
+  color: var(--color-text-muted, #898989);
   margin-bottom: var(--space-6, 1.5rem);
 }
 
 .mg-victory-stats strong {
-  color: var(--color-text, #e2e8f0);
+  color: var(--color-text, #FAFAFA);
 }
 
 @keyframes mg-bounce {

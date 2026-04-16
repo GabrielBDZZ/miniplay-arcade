@@ -13,8 +13,9 @@ export function renderGamePage(container: HTMLElement, gameId: string): void {
     container.innerHTML = `
       <div class="main-content">
         <div class="container" style="text-align: center; padding-top: var(--space-20);">
-          <p style="font-size: var(--text-4xl); margin-bottom: var(--space-4);">&#128533;</p>
-          <h2 style="margin-bottom: var(--space-4);">Jogo nao encontrado</h2>
+          <p style="font-size: var(--text-4xl); margin-bottom: var(--space-4); opacity: 0.5;">&#128533;</p>
+          <h2 style="margin-bottom: var(--space-2); font-weight: var(--font-medium);">Jogo nao encontrado</h2>
+          <p style="color: var(--color-text-muted); margin-bottom: var(--space-6); font-size: var(--text-sm);">O jogo que voce procura nao existe ou foi removido.</p>
           <button class="btn btn--primary" id="back-home">Voltar ao inicio</button>
         </div>
       </div>

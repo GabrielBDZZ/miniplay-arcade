@@ -332,7 +332,7 @@ function render() {
         display: flex;
         align-items: center;
         justify-content: center;
-        font-family: var(--font-ui, 'Segoe UI', sans-serif);
+        font-family: var(--font-ui, 'Outfit', sans-serif);
         font-weight: 800;
         font-size: ${tileFontSize(v)};
         color: ${colors.fg};
@@ -451,7 +451,7 @@ function buildDOM(el: HTMLElement) {
       user-select: none;
       -webkit-user-select: none;
       touch-action: none;
-      font-family: var(--font-ui, 'Segoe UI', sans-serif);
+      font-family: var(--font-ui, 'Outfit', sans-serif);
       color: var(--color-text, #e0e0e0);
     }
 
@@ -467,7 +467,7 @@ function buildDOM(el: HTMLElement) {
 
     .g2048-title {
       font-size: 2.2rem;
-      font-weight: 900;
+      font-weight: 700;
       background: linear-gradient(135deg, #edcf72, #f2b179, #f67c5f);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -481,8 +481,8 @@ function buildDOM(el: HTMLElement) {
     }
 
     .g2048-score-box {
-      background: var(--color-bg-secondary, #1a1a2e);
-      border: 1px solid var(--color-border, #333);
+      background: var(--color-bg-secondary, #171717);
+      border: 1px solid var(--color-border, #2E2E2E);
       border-radius: var(--radius-md, 8px);
       padding: var(--space-2, 8px) var(--space-3, 12px);
       text-align: center;
@@ -514,11 +514,11 @@ function buildDOM(el: HTMLElement) {
     .g2048-btn {
       flex: 1;
       padding: var(--space-2, 8px) var(--space-3, 12px);
-      border: 1px solid var(--color-border, #333);
+      border: 1px solid var(--color-border, #2E2E2E);
       border-radius: var(--radius-md, 8px);
-      background: var(--color-bg-secondary, #1a1a2e);
+      background: var(--color-bg-secondary, #171717);
       color: var(--color-text, #e0e0e0);
-      font-family: var(--font-ui, 'Segoe UI', sans-serif);
+      font-family: var(--font-ui, 'Outfit', sans-serif);
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
@@ -527,9 +527,9 @@ function buildDOM(el: HTMLElement) {
     }
 
     .g2048-btn:hover {
-      background: var(--color-primary, #6c63ff);
-      border-color: var(--color-primary, #6c63ff);
-      color: #fff;
+      background: var(--color-brand, #3ECF8E);
+      border-color: var(--color-brand, #3ECF8E);
+      color: #111;
     }
 
     .g2048-btn:active {
@@ -547,8 +547,8 @@ function buildDOM(el: HTMLElement) {
     .g2048-bg-grid {
       position: absolute;
       top: 0; left: 0; right: 0; bottom: 0;
-      background: var(--color-bg-secondary, #1a1a2e);
-      border: 2px solid var(--color-border, #333);
+      background: var(--color-bg-secondary, #171717);
+      border: 2px solid var(--color-border, #2E2E2E);
       border-radius: var(--radius-lg, 12px);
       display: grid;
       grid-template-columns: repeat(${SIZE}, 1fr);
@@ -558,7 +558,7 @@ function buildDOM(el: HTMLElement) {
     }
 
     .g2048-cell {
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(255, 255, 255, 0.03);
       border-radius: var(--radius-md, 8px);
     }
 

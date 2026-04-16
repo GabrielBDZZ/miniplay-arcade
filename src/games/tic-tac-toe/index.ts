@@ -121,7 +121,7 @@ function render() {
 
       .ttt-title {
         font-size: var(--text-2xl);
-        font-weight: var(--font-bold);
+        font-weight: var(--font-medium);
         letter-spacing: -0.02em;
         text-align: center;
         margin: 0;
@@ -145,14 +145,15 @@ function render() {
       .ttt-score-label {
         font-size: var(--text-xs);
         font-weight: var(--font-medium);
+        font-family: var(--font-mono);
         color: var(--color-text-muted);
         text-transform: uppercase;
-        letter-spacing: 0.05em;
+        letter-spacing: 0.08em;
       }
 
       .ttt-score-value {
         font-size: var(--text-2xl);
-        font-weight: var(--font-extrabold);
+        font-weight: var(--font-semibold);
         font-family: var(--font-mono);
       }
 
@@ -162,7 +163,7 @@ function render() {
 
       .ttt-status {
         font-size: var(--text-lg);
-        font-weight: var(--font-semibold);
+        font-weight: var(--font-medium);
         min-height: 2em;
         display: flex;
         align-items: center;
@@ -205,8 +206,8 @@ function render() {
       }
 
       @keyframes ttt-win-glow {
-        0%, 100% { box-shadow: 0 0 8px rgba(16, 185, 129, 0.4); }
-        50% { box-shadow: 0 0 24px rgba(16, 185, 129, 0.8); }
+        0%, 100% { box-shadow: 0 0 8px rgba(62, 207, 142, 0.4); }
+        50% { box-shadow: 0 0 24px rgba(62, 207, 142, 0.8); }
       }
 
       .ttt-board {
@@ -230,7 +231,7 @@ function render() {
         align-items: center;
         justify-content: center;
         font-size: clamp(2rem, 8vw, 3.5rem);
-        font-weight: var(--font-extrabold);
+        font-weight: var(--font-bold);
         cursor: pointer;
         transition: background var(--transition-fast), transform var(--transition-fast);
         aspect-ratio: 1;
@@ -259,12 +260,12 @@ function render() {
 
       .ttt-cell-x {
         color: var(--color-primary-light);
-        text-shadow: 0 0 12px rgba(124, 58, 237, 0.5);
+        text-shadow: 0 0 12px rgba(62, 207, 142, 0.5);
       }
 
       .ttt-cell-o {
         color: var(--color-secondary-light);
-        text-shadow: 0 0 12px rgba(6, 182, 212, 0.5);
+        text-shadow: 0 0 12px rgba(107, 110, 250, 0.5);
       }
 
       .ttt-cell-new {
@@ -272,7 +273,7 @@ function render() {
       }
 
       .ttt-cell-win {
-        background: rgba(16, 185, 129, 0.15) !important;
+        background: rgba(62, 207, 142, 0.15) !important;
         animation: ttt-win-glow 1s ease-in-out infinite;
       }
 
@@ -297,19 +298,21 @@ function render() {
       }
 
       .ttt-btn:hover {
-        border-color: var(--color-primary);
+        border-color: var(--color-brand);
         background: var(--color-bg-card-hover);
-        box-shadow: var(--shadow-glow-primary);
+        box-shadow: 0 0 16px rgba(62, 207, 142, 0.2);
       }
 
       .ttt-btn-primary {
-        background: var(--color-primary);
-        border-color: var(--color-primary);
+        background: var(--color-brand);
+        border-color: var(--color-brand);
+        color: #111;
       }
 
       .ttt-btn-primary:hover {
         background: var(--color-primary-dark);
         border-color: var(--color-primary-dark);
+        color: #111;
       }
 
       .ttt-turn-indicator {

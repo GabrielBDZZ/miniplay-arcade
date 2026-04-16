@@ -17,22 +17,32 @@ export function renderHome(container: HTMLElement): void {
     <div class="main-content">
       <div class="container">
         <section class="hero">
-          <h1 class="hero__title">MiniPlay Arcade</h1>
-          <p class="hero__subtitle">Escolha um dos mini-jogos abaixo e divirta-se!</p>
+          <span class="hero__eyebrow">arcade &bull; browser games</span>
+          <h1 class="hero__title">
+            Jogue direto no<br><span class="hero__title-accent">navegador.</span>
+          </h1>
+          <p class="hero__subtitle">
+            Mini-jogos arcade feitos para voce jogar agora. Sem download, sem cadastro, sem espera.
+          </p>
         </section>
+
+        <p class="section-label">jogos disponiveis</p>
         <div class="game-grid">
           ${games.map(game => `
             <div class="game-card" data-game-id="${game.id}">
-              <div class="game-card__icon">${game.icon}</div>
+              <div class="game-card__top">
+                <div class="game-card__icon">${game.icon}</div>
+                <span class="game-card__tag game-card__tag--${game.difficulty}">${getDifficultyLabel(game.difficulty)}</span>
+              </div>
               <h3 class="game-card__title">${game.name}</h3>
               <p class="game-card__description">${game.description}</p>
-              <span class="game-card__tag">${getDifficultyLabel(game.difficulty)}</span>
+              <span class="game-card__arrow">&rarr;</span>
             </div>
           `).join('')}
           ${games.length === 0 ? `
-            <div style="grid-column: 1 / -1; text-align: center; padding: var(--space-16) 0; color: var(--color-text-muted);">
-              <p style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">&#128302;</p>
-              <p>Nenhum jogo registrado ainda. Os jogos serao adicionados em breve!</p>
+            <div class="empty-state">
+              <p class="empty-state__icon">&#128302;</p>
+              <p class="empty-state__text">Nenhum jogo registrado ainda. Os jogos serao adicionados em breve!</p>
             </div>
           ` : ''}
         </div>

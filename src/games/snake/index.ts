@@ -53,19 +53,19 @@ let touchStartY = 0;
 
 // Resolved CSS colors (read once from computed styles)
 let colors = {
-  bgPrimary: '#0a0a0f',
-  bgSecondary: '#14141f',
-  bgCard: '#1a1a2e',
-  primary: '#7c3aed',
-  primaryLight: '#a78bfa',
-  secondary: '#06b6d4',
+  bgPrimary: '#121212',
+  bgSecondary: '#171717',
+  bgCard: '#1F1F1F',
+  primary: '#3ECF8E',
+  primaryLight: '#84DEB5',
+  secondary: '#6B6EFA',
   accent: '#f59e0b',
   accentLight: '#fbbf24',
-  success: '#10b981',
-  error: '#ef4444',
-  text: '#f1f5f9',
-  textMuted: '#94a3b8',
-  border: '#2a2a3e',
+  success: '#3ECF8E',
+  error: '#E54D2E',
+  text: '#FAFAFA',
+  textMuted: '#898989',
+  border: '#2E2E2E',
 };
 
 // Cached cell size
@@ -283,7 +283,7 @@ function drawEyes(_head: Point, size: number, hx: number, hy: number): void {
   ctx.fill();
 
   // Pupil
-  ctx.fillStyle = '#0a0a0f';
+  ctx.fillStyle = '#121212';
   ctx.beginPath();
   ctx.arc(e1x, e1y, pupilR, 0, Math.PI * 2);
   ctx.fill();
@@ -318,7 +318,7 @@ function drawHUD(): void {
   if (!ctx || !canvas) return;
   const w = canvas.width;
 
-  ctx.font = `bold 14px Inter, system-ui, sans-serif`;
+  ctx.font = `bold 14px Outfit, system-ui, sans-serif`;
   ctx.textBaseline = 'top';
 
   // Score
@@ -338,19 +338,19 @@ function drawOverlay(title: string, subtitle: string, showBtn: boolean): void {
   const h = canvas.height;
 
   // Dim background
-  ctx.fillStyle = 'rgba(10, 10, 15, 0.78)';
+  ctx.fillStyle = 'rgba(18, 18, 18, 0.78)';
   ctx.fillRect(0, 0, w, h);
 
   // Title
   ctx.fillStyle = colors.text;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.font = `bold 28px Inter, system-ui, sans-serif`;
+  ctx.font = `bold 28px Outfit, system-ui, sans-serif`;
   ctx.fillText(title, w / 2, h * 0.36);
 
   // Subtitle
   ctx.fillStyle = colors.textMuted;
-  ctx.font = `16px Inter, system-ui, sans-serif`;
+  ctx.font = `16px Outfit, system-ui, sans-serif`;
   ctx.fillText(subtitle, w / 2, h * 0.48);
 
   if (showBtn) {
@@ -368,7 +368,7 @@ function drawOverlay(title: string, subtitle: string, showBtn: boolean): void {
     ctx.shadowBlur = 0;
 
     ctx.fillStyle = '#fff';
-    ctx.font = `bold 16px Inter, system-ui, sans-serif`;
+    ctx.font = `bold 16px Outfit, system-ui, sans-serif`;
     ctx.fillText('Jogar', w / 2, by + btnH / 2);
   }
 }
@@ -627,14 +627,14 @@ const game: GameModule = {
       .snake-canvas {
         border-radius: var(--radius-md);
         border: 2px solid var(--color-border);
-        box-shadow: var(--shadow-glow-primary);
+        box-shadow: 0 0 20px rgba(62, 207, 142, 0.15);
         display: block;
         image-rendering: pixelated;
       }
       .snake-controls-hint {
         font-family: var(--font-ui);
         font-size: var(--text-sm);
-        color: var(--color-text-dim);
+        color: var(--color-text-muted);
         text-align: center;
       }
     `;
