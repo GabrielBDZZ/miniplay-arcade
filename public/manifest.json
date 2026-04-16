@@ -1,0 +1,20 @@
+{
+  "name": "MiniPlay Arcade",
+  "short_name": "MiniPlay",
+  "description": "Plataforma web de mini-jogos arcade. Jogue Tic Tac Toe, Memory Game, Snake, Whack-a-Mole, 2048 e mais!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#7c3aed",
+  "orientation": "any",
+  "categories": ["games", "entertainment"],
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

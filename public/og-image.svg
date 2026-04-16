@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="100%" style="stop-color:#14141f"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#7c3aed"/>
+      <stop offset="100%" style="stop-color:#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1120" height="550" rx="24" fill="none" stroke="url(#glow)" stroke-width="2" opacity="0.4"/>
+  <text x="600" y="260" font-family="sans-serif" font-size="120" font-weight="800" fill="url(#glow)" text-anchor="middle">&#127918;</text>
+  <text x="600" y="370" font-family="sans-serif" font-size="64" font-weight="800" fill="#f1f5f9" text-anchor="middle">MiniPlay Arcade</text>
+  <text x="600" y="430" font-family="sans-serif" font-size="28" font-weight="400" fill="#94a3b8" text-anchor="middle">Sua plataforma de mini-jogos favorita</text>
+  <g transform="translate(370, 480)" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0.6">
+    <rect width="40" height="40" rx="8"/><text x="20" y="28" font-size="20" text-anchor="middle" fill="#7c3aed">&#9899;</text>
+  </g>
+  <g transform="translate(440, 480)" fill="none" stroke="#06b6d4" stroke-width="2" opacity="0.6">
+    <rect width="40" height="40" rx="8"/><text x="20" y="28" font-size="20" text-anchor="middle" fill="#06b6d4">&#128051;</text>
+  </g>
+  <g transform="translate(510, 480)" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.6">
+    <rect width="40" height="40" rx="8"/><text x="20" y="28" font-size="20" text-anchor="middle" fill="#f59e0b">&#128013;</text>
+  </g>
+  <g transform="translate(580, 480)" fill="none" stroke="#10b981" stroke-width="2" opacity="0.6">
+    <rect width="40" height="40" rx="8"/><text x="20" y="28" font-size="20" text-anchor="middle" fill="#10b981">&#128056;</text>
+  </g>
+  <g transform="translate(650, 480)" fill="none" stroke="#ef4444" stroke-width="2" opacity="0.6">
+    <rect width="40" height="40" rx="8"/><text x="20" y="28" font-size="20" text-anchor="middle" fill="#ef4444">&#128290;</text>
+  </g>
+  <g transform="translate(720, 480)" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0.6">
+    <rect width="40" height="40" rx="8"/><text x="20" y="28" font-size="20" text-anchor="middle" fill="#7c3aed">&#127922;</text>
+  </g>
+</svg>
